@@ -44,9 +44,6 @@ flappy-square-game/
     └── main.jsx
 ```
 
-## 📸 Screenshot
-*(Insert screenshot of the game here once running)*
-
 ---
 
 Enjoy flapping your way to victory! 🎉
